@@ -158,6 +158,7 @@ UART is commonly used in:
 
 ## 12. Author
  Vilasini S
+ 
 **Project:** UART Transmitter and Receiver Verification Using SystemVerilog and UVM
 
 **Domain:** VLSI Design and Functional Verification
